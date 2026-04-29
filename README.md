@@ -1,7 +1,7 @@
 # 🌌 Planos del Aprendizaje: Armando el Circuito Comunicativo
 
 ### 🛰️ Título:
-**Plano comunicativo – Nave [Nombre del Grupo]**
+**Plano comunicativo – Nave [Nombre del Grupo]***
 
 ---
 
